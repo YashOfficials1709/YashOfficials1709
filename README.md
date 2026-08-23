@@ -65,7 +65,7 @@ Machine-learning project for predicting mobile phone prices using device specifi
 ## 🤝 Let's Connect
 
 * LinkedIn: [www.linkedin.com/in/yash-raj-mani-5a72ab370]
-* GitHub: [@YashOfficials1709]
+* GitHub: [[@YashOfficials1709](https://github.com/YashOfficials1709)]
 
 ---
 
